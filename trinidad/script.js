@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
     let currentPage = 1;
 
     const results = [
+        { date: '28 NOV 2026', numbers: '5 0 9 8' },
         { date: '27 NOV 2026', numbers: '3 1 1 8' },
         { date: '26 NOV 2026', numbers: '9 0 0 5' },
         { date: '25 NOV 2026', numbers: '2 4 7 5' },
