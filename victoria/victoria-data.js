@@ -5,10 +5,24 @@ var lotteryData = [
     
     
     {
+        date: "2026-12-01",
+        draw10pm: "5518",
+        draw12am: "0000",
+        draw2am: "0000",
+        draw4am: "0000"
+    },
+    {
+        date: "2026-11-30",
+        draw10pm: "2797",
+        draw12am: "7414",
+        draw2am: "2756",
+        draw4am: "8696"
+    },
+    {
         date: "2026-11-29",
         draw10pm: "9320",
         draw12am: "6985",
-        draw2am: "2756",
+        draw2am: "0423",
         draw4am: "6434"
     },
     {
@@ -38,20 +52,6 @@ var lotteryData = [
         draw12am: "2841",
         draw2am: "6895",
         draw4am: "1018"
-    },
-    {
-        date: "2026-11-24",
-        draw10pm: "4138",
-        draw12am: "9237",
-        draw2am: "7048",
-        draw4am: "5022"
-    },
-    {
-        date: "2026-11-23",
-        draw10pm: "6486",
-        draw12am: "7100",
-        draw2am: "9255",
-        draw4am: "7338"
     }
     
 ];
