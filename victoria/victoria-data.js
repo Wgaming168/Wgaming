@@ -9,7 +9,7 @@ var lotteryData = [
         draw10pm: "8067",
         draw12am: "8554",
         draw2am: "9978",
-        draw4am: "0000"
+        draw4am: "3772"
     },
     {
         date: "2026-12-01",
