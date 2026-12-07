@@ -2,6 +2,13 @@
 // Easy daily updates - just add new entry at top with today's date
 
 var lotteryData = [
+    
+    {
+        date: "2026-12-07",
+        first: "4369 ",
+        second: "4040",
+        third: "8888" 
+    }
     {
         date: "2026-12-06",
         first: "3870 ",
