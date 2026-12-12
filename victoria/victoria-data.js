@@ -5,6 +5,13 @@ var lotteryData = [
     
     
     {
+        date: "2026-12-12",
+        draw10pm: "9514",
+        draw12am: "4600",
+        draw2am: "1196",
+        draw4am: "7631"
+    },
+    {
         date: "2026-12-11",
         draw10pm: "8162",
         draw12am: "7125",
@@ -45,13 +52,6 @@ var lotteryData = [
         draw12am: "3698",
         draw2am: "4952",
         draw4am: "2337"
-    },
-    {
-        date: "2026-12-05",
-        draw10pm: "4149",
-        draw12am: "9741",
-        draw2am: "0255",
-        draw4am: "8827"
     }
     
 ];
