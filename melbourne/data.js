@@ -4,6 +4,12 @@
 var lotteryData = [
     
     {
+        date: "2026-12-24",
+        first: "3835 ",
+        second: "5858",
+        third: "9696" 
+    }
+    {
         date: "2026-12-23",
         first: "6476 ",
         second: "5050",
